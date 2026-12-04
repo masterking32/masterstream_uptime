@@ -12,7 +12,7 @@
     "uptimeYear": "99.98%",
     "time": 121,
     "timeDay": 127,
-    "timeWeek": 130,
+    "timeWeek": 135,
     "timeMonth": 121,
     "timeYear": 122,
     "dailyMinutesDown": {
@@ -25,20 +25,21 @@
     "url": "$IR1",
     "icon": "https://masterstream.ir/images/flags/ir.svg",
     "slug": "iran-1-parvaresh-dadeha",
-    "status": "up",
-    "uptime": "99.51%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.06%",
-    "uptimeYear": "99.51%",
+    "status": "down",
+    "uptime": "99.48%",
+    "uptimeDay": "97.96%",
+    "uptimeWeek": "99.71%",
+    "uptimeMonth": "98.99%",
+    "uptimeYear": "99.48%",
     "time": 194,
     "timeDay": 215,
-    "timeWeek": 208,
-    "timeMonth": 199,
+    "timeWeek": 215,
+    "timeMonth": 198,
     "timeYear": 194,
     "dailyMinutesDown": {
       "2026-10-08": 30,
-      "2026-11-14": 411
+      "2026-11-14": 411,
+      "2026-12-04": 29
     }
   },
   {
@@ -46,20 +47,21 @@
     "url": "$IR2",
     "icon": "https://masterstream.ir/images/flags/ir.svg",
     "slug": "iran-2-mobin",
-    "status": "up",
-    "uptime": "99.52%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.07%",
-    "uptimeYear": "99.52%",
+    "status": "down",
+    "uptime": "99.49%",
+    "uptimeDay": "98.25%",
+    "uptimeWeek": "99.75%",
+    "uptimeMonth": "99.01%",
+    "uptimeYear": "99.49%",
     "time": 193,
     "timeDay": 205,
-    "timeWeek": 219,
+    "timeWeek": 228,
     "timeMonth": 198,
     "timeYear": 193,
     "dailyMinutesDown": {
       "2026-10-08": 26,
-      "2026-11-14": 407
+      "2026-11-14": 407,
+      "2026-12-04": 25
     }
   },
   {
@@ -67,20 +69,21 @@
     "url": "$IR3",
     "icon": "https://masterstream.ir/images/flags/ir.svg",
     "slug": "iran-3-nour",
-    "status": "up",
-    "uptime": "99.53%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.08%",
-    "uptimeYear": "99.53%",
+    "status": "down",
+    "uptime": "99.51%",
+    "uptimeDay": "98.54%",
+    "uptimeWeek": "99.79%",
+    "uptimeMonth": "99.03%",
+    "uptimeYear": "99.51%",
     "time": 207,
     "timeDay": 200,
-    "timeWeek": 241,
-    "timeMonth": 221,
+    "timeWeek": 254,
+    "timeMonth": 220,
     "timeYear": 207,
     "dailyMinutesDown": {
       "2026-10-08": 22,
-      "2026-11-14": 403
+      "2026-11-14": 403,
+      "2026-12-04": 21
     }
   },
   {
@@ -88,21 +91,22 @@
     "url": "$IR4",
     "icon": "https://masterstream.ir/images/flags/ir.svg",
     "slug": "iran-4-asia-tech",
-    "status": "up",
-    "uptime": "99.21%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.09%",
-    "uptimeYear": "99.21%",
+    "status": "down",
+    "uptime": "99.19%",
+    "uptimeDay": "98.83%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.05%",
+    "uptimeYear": "99.19%",
     "time": 191,
     "timeDay": 204,
-    "timeWeek": 212,
+    "timeWeek": 219,
     "timeMonth": 196,
     "timeYear": 191,
     "dailyMinutesDown": {
       "2026-10-08": 18,
       "2026-10-20": 294,
-      "2026-11-14": 399
+      "2026-11-14": 399,
+      "2026-12-04": 17
     }
   },
   {
@@ -110,21 +114,22 @@
     "url": "$IR5",
     "icon": "https://masterstream.ir/images/flags/ir.svg",
     "slug": "iran-5-respina-shiraz",
-    "status": "up",
-    "uptime": "98.88%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.10%",
-    "uptimeYear": "98.88%",
+    "status": "down",
+    "uptime": "98.87%",
+    "uptimeDay": "99.11%",
+    "uptimeWeek": "99.87%",
+    "uptimeMonth": "99.07%",
+    "uptimeYear": "98.87%",
     "time": 195,
     "timeDay": 216,
-    "timeWeek": 209,
+    "timeWeek": 216,
     "timeMonth": 196,
     "timeYear": 195,
     "dailyMinutesDown": {
       "2026-10-16": 317,
       "2026-10-20": 294,
-      "2026-11-14": 395
+      "2026-11-14": 395,
+      "2026-12-04": 13
     }
   },
   {
@@ -132,20 +137,21 @@
     "url": "$DE1",
     "icon": "https://masterstream.ir/images/flags/de.svg",
     "slug": "germany-1",
-    "status": "up",
+    "status": "down",
     "uptime": "99.93%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.11%",
+    "uptimeDay": "99.40%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.09%",
     "uptimeYear": "99.89%",
     "time": 121,
     "timeDay": 128,
-    "timeWeek": 132,
-    "timeMonth": 121,
+    "timeWeek": 138,
+    "timeMonth": 120,
     "timeYear": 122,
     "dailyMinutesDown": {
       "2026-09-24": 175,
-      "2026-11-14": 391
+      "2026-11-14": 391,
+      "2026-12-04": 9
     }
   },
   {
@@ -153,22 +159,23 @@
     "url": "$DE2",
     "icon": "https://masterstream.ir/images/flags/de.svg",
     "slug": "germany-2",
-    "status": "up",
+    "status": "down",
     "uptime": "99.89%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.12%",
+    "uptimeDay": "99.69%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.11%",
     "uptimeYear": "99.88%",
     "time": 122,
     "timeDay": 128,
-    "timeWeek": 131,
-    "timeMonth": 121,
+    "timeWeek": 137,
+    "timeMonth": 120,
     "timeYear": 122,
     "dailyMinutesDown": {
       "2026-01-21": 50,
       "2026-02-11": 21,
       "2026-09-24": 171,
-      "2026-11-14": 387
+      "2026-11-14": 387,
+      "2026-12-04": 5
     }
   },
   {
@@ -176,19 +183,20 @@
     "url": "$DE3",
     "icon": "https://masterstream.ir/images/flags/de.svg",
     "slug": "germany-3",
-    "status": "up",
+    "status": "down",
     "uptime": "99.93%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.13%",
     "uptimeYear": "99.93%",
     "time": 122,
     "timeDay": 130,
-    "timeWeek": 133,
-    "timeMonth": 121,
+    "timeWeek": 139,
+    "timeMonth": 120,
     "timeYear": 122,
     "dailyMinutesDown": {
-      "2026-11-14": 383
+      "2026-11-14": 383,
+      "2026-12-04": 0
     }
   },
   {
@@ -204,8 +212,8 @@
     "uptimeYear": "99.98%",
     "time": 121,
     "timeDay": 128,
-    "timeWeek": 131,
-    "timeMonth": 121,
+    "timeWeek": 137,
+    "timeMonth": 120,
     "timeYear": 122,
     "dailyMinutesDown": {
       "2026-06-21": 51,
@@ -225,8 +233,8 @@
     "uptimeYear": "100.00%",
     "time": 116,
     "timeDay": 118,
-    "timeWeek": 122,
-    "timeMonth": 118,
+    "timeWeek": 128,
+    "timeMonth": 117,
     "timeYear": 117,
     "dailyMinutesDown": {}
   },
@@ -243,8 +251,8 @@
     "uptimeYear": "99.34%",
     "time": 118,
     "timeDay": 115,
-    "timeWeek": 121,
-    "timeMonth": 118,
+    "timeWeek": 127,
+    "timeMonth": 117,
     "timeYear": 117,
     "dailyMinutesDown": {
       "2026-01-20": 17,
