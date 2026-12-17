@@ -1,7 +1,7 @@
 url: $IR4
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-17T03:24:35.836Z
+status: up
+code: 200
+responseTime: 176
+lastUpdated: 2026-12-17T08:50:00.316Z
 startTime: 2026-10-02T14:54:38.656Z
 generator: Upptime <https://github.com/upptime/upptime>
