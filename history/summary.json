@@ -25,23 +25,23 @@
     "url": "$IR1",
     "icon": "https://masterstream.ir/images/flags/ir.svg",
     "slug": "iran-1-parvaresh-dadeha",
-    "status": "down",
-    "uptime": "99.01%",
-    "uptimeDay": "79.21%",
-    "uptimeWeek": "97.03%",
-    "uptimeMonth": "98.21%",
-    "uptimeYear": "99.01%",
+    "status": "up",
+    "uptime": "98.99%",
+    "uptimeDay": "77.36%",
+    "uptimeWeek": "96.77%",
+    "uptimeMonth": "98.15%",
+    "uptimeYear": "98.99%",
     "time": 198,
-    "timeDay": 0,
-    "timeWeek": 191,
-    "timeMonth": 211,
+    "timeDay": 165,
+    "timeWeek": 187,
+    "timeMonth": 209,
     "timeYear": 198,
     "dailyMinutesDown": {
       "2026-10-08": 30,
       "2026-11-14": 411,
       "2026-12-04": 145,
       "2026-12-17": 338,
-      "2026-12-27": 299
+      "2026-12-27": 326
     }
   },
   {
